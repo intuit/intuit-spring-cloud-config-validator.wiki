@@ -4,7 +4,7 @@
 1. <a href="#enable-pre-receive-hook">Enable Pre-receive Hook</a>
 1. <a href="#disable-pre-receive-hook">Disable Pre-receive Hook</a>
 
-<a name="github-pre-receive-hooks">
+<a name="github-pre-receive-hooks"></a>
 ## Github Pre-receive Hooks
 
 > **Information**
@@ -21,7 +21,7 @@ Validate Pull Requests   | When pressing the button `Merge Pull Request` when ac
 
 Enabling or disabling the hook is enabled.
 
-<a name="enable-pre-receive-hook">
+<a name="enable-pre-receive-hook"></a>
 ## Enable Pre-receive Hook
 
 > **Note**
@@ -31,7 +31,7 @@ Go to <i class="icon-cog"></i> **Settings -> Hooks and services -> Pre-receive h
 
 [[images/enabled-spring-cloud-config-validator.png]]
 
-<a name="disable-pre-receive-hook">
+<a name="disable-pre-receive-hook"></a>
 ## Disable Pre-receive Hook
 
 > **Note**

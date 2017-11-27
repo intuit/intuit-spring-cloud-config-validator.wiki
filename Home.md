@@ -9,7 +9,7 @@
 > - If you have general questions regarding validation of config repo files, read on.
 > - If you want to jump ahead on the technical details, go to the sidebar with the topics in the order presented.
 
-<a name="purpose" />
+<a name="purpose"></a>
 ## What's the purpose of the Config Validator?
 
 > **Requirement**
@@ -21,12 +21,12 @@ This project is an optional helper service that can help you and your team incre
 
 Go to section [Setup Config Repo Hook](Setup-Config-Repo-Pre-receive-Hook) if you already know about it and is ready to setup your repo.
 
-<a name="files" />
+<a name="files"></a>
 ## What kind of files does this project validate?
 
 This project will validate the extension files supported by the Spring Cloud Config Server, namely with extensions `.json`, `.yml` or `.yaml`, or `.properties`.
 
-<a name="validations" />
+<a name="validations"></a>
 ## What kind of validation does it perform?
 
 At this first implementation, this script will only perform `static` validation based on the file extension.
@@ -37,7 +37,7 @@ At this first implementation, this script will only perform `static` validation 
 
 Future releases will implement more validations.
 
-<a name="user-validations" />
+<a name="user-validations"></a>
 ## Can I add my own validations?
 
 Version `v1.0.0` only supports static validation base on file extension as described above. We have plans to perform the following:
@@ -49,12 +49,12 @@ Version `v1.0.0` only supports static validation base on file extension as descr
 
 Please contact the team on the links below for requirements.
 
-<a name="setup" />
+<a name="setup"></a>
 ## What are the steps to setup my config repo?
 
 Make sure you already have [setup a config repo with properties](https://github.intuit.com/servicesplatform-tools/spring-cloud-config-reference-service/wiki/Config-Properties-Setup). Then, you can go to the section [Setup Config Repo Hook](Setup-Config-Repo-Pre-receive-Hook) for details.
 
-<a name="run-local" />
+<a name="run-local"></a>
 ## Can I run the scripts locally?
 
 Yes, you can! Before you do so, make sure you have either Python or Docker to execute the validation locally.

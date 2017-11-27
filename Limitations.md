@@ -2,7 +2,7 @@
 
 1. <a href="#validation">Validation Limitations</a>
 
-<a name="validation">
+<a name="validation"></a>
 ## Validation Limitations
 
 The Config Validator cannot perform the following:

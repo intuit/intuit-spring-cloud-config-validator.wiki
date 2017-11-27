@@ -6,7 +6,7 @@
 1. <a href="#git-push-validation-error-new-branch">Validation upon "git push" of new branches</a>
 1. <a href="#fixing-errors">Fixing errors</a>
 
-<a name="requirements">
+<a name="requirements"></a>
 ## Requirements
 
 > **Requirements:**
@@ -14,7 +14,7 @@
 > - Before you continue, make sure you have followed the instructions to [setup your config repo](https://github.intuit.com/servicesplatform-tools/spring-cloud-config-reference-service/wiki/Config-Properties-Setup).
 > - You have already [Setup Config Repo Hook](Setup-Config-Repo-Pre-receive-Hook).
 
-<a name="commit-your-changes">
+<a name="commit-your-changes"></a>
 ## Commit your changes
 
 As usual, make changes to your configuration files and commit the changes. No matter how many commits you have created, the Config Validator will be executed by Github Enterprise upon attempting to merge the changes. For instance, the following example shows multiple commits.
@@ -99,7 +99,7 @@ index ae45a1b..9f84b22 100644
 
 Sometimes those errors are invisible to naked eyes during the stressful times. The next section shows the result of the Config Validator execution.
 
-<a name="git-push-validation-error">
+<a name="git-push-validation-error"></a>
 ## Validation upon "git push"
 
 The validation will be executed by Github Enterprise when the commit objects are received. When the validation identifies errors, the `git push` command will fail showing:
@@ -143,7 +143,7 @@ At this point, the only way to push the changes to the config repo is to fix the
 > - The broken set of commits you are trying to push is still in your local workspace.
 > - You MUST fix the errors before trying to push commits again.
 
-<a name="git-push-validation-error-new-branch">
+<a name="git-push-validation-error-new-branch"></a>
 ## Validation upon "git push" of new branches
 
 Because branches are pointers in Git, there is no way to understand where the new branch has been branched off of. For this reason, when you execute `git push` of a new branch to the Intuit Github origin, the validator will validate all the current files in the current `HEAD` of the branch. For instance:
@@ -188,7 +188,7 @@ This validation will guarantee that new branches with broken configuration canno
 > - The broken set of commits you are trying to push is still in your local workspace.
 > - You MUST fix the errors before trying to push commits again.
 
-<a name="fixing-errors">
+<a name="fixing-errors"></a>
 ## Fixing Errors
 
 When you have local problems, you have different options:
