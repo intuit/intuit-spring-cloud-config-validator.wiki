@@ -11,7 +11,6 @@
 
 > **Requirements:**
 
-> - Before you continue, make sure you have followed the instructions to [setup your config repo](https://github.intuit.com/servicesplatform-tools/spring-cloud-config-reference-service/wiki/Config-Properties-Setup).
 > - You have already [Setup Config Repo Hook](Setup-Config-Repo-Pre-receive-Hook).
 
 <a name="commit-your-changes"></a>
@@ -32,7 +31,7 @@ Those new 3 commits introduced errors. For example:
 ```diff
 $ git show
 commit e80c30606223ee39aeddf3f01086523f0288ed6d
-Author: Marcello de Sales <Marcello_DeSales@intuit.com>
+Author: Marcello de Sales <Marcello.DeSales@gmail.com>
 Date:   Mon Feb 27 22:10:30 2017 -0800
 
     CFG-462: New broken change: .json file
@@ -57,7 +56,7 @@ index 16df728..0a45faf 100644
 
 $ git show 1dc0b77
 commit 1dc0b7704d9191f08797cf4f34d4f116a5abe9e7
-Author: Marcello de Sales <Marcello_DeSales@intuit.com>
+Author: Marcello de Sales <Marcello.DeSales@gmail.com>
 Date:   Mon Feb 27 22:09:05 2017 -0800
 
     CFG-462: New broken change: .properties file
@@ -76,7 +75,7 @@ index ce0c415..6c3de28 100644
  endpoints.enabled: true
 
 commit b7963fac97c2a33cf1a9a76262137e258dcdcc5d
-Author: Marcello de Sales <Marcello_DeSales@intuit.com>
+Author: Marcello de Sales <Marcello.DeSales@gmail.com>
 Date:   Mon Feb 27 14:15:43 2017 -0800
 
     CFG-233: New broken change: .yml file
@@ -130,9 +129,9 @@ remote: (x) File publisher.properties is invalid: local variable 'wspacere' refe
 remote: (x) File publisher-onboard_preprod.yml is invalid: mapping values are not allowed here
 remote:   in "publisher-onboard_preprod.yml", line 4, column 7
 remote: (x) File .matrix.json is invalid: No JSON object could be decoded
-To git@github.intuit.com:servicesplatform-tools/spring-cloud-config-publisher-config.git
+To git@github.company.com:servicesplatform-tools/spring-cloud-config-publisher-config.git
  ! [remote rejected] develop -> develop (pre-receive hook declined)
-error: failed to push some refs to 'git@github.intuit.com:servicesplatform-tools/spring-cloud-config-publisher-config.git'
+error: failed to push some refs to 'git@github.company.com:servicesplatform-tools/spring-cloud-config-publisher-config.git'
 ```
 
 At this point, the only way to push the changes to the config repo is to fix the syntax error in the file.
@@ -175,9 +174,9 @@ remote: (v) File publisher-onboard_preprodtemp.yml is valid!
 remote: (x) File publisher.properties is invalid: local variable 'wspacere' referenced before assignment
 remote: (v) File publisher-prf.yml is valid!
 remote: (x) File .matrix.json is invalid: No JSON object could be decoded
-To git@github.intuit.com:servicesplatform-tools/spring-cloud-config-publisher-config.git
+To git@github.company.com:servicesplatform-tools/spring-cloud-config-publisher-config.git
  ! [remote rejected] feature/new-validation -> feature/new-validation (pre-receive hook declined)
-error: failed to push some refs to 'git@github.intuit.com:servicesplatform-tools/spring-cloud-config-publisher-config.git'
+error: failed to push some refs to 'git@github.company.com:servicesplatform-tools/spring-cloud-config-publisher-config.git'
 ```
 
 This validation will guarantee that new branches with broken configuration cannot be pushed until the errors are fixed.
