@@ -145,7 +145,7 @@ At this point, the only way to push the changes to the config repo is to fix the
 <a name="git-push-validation-error-new-branch"></a>
 ## Validation upon "git push" of new branches
 
-Because branches are pointers in Git, there is no way to understand where the new branch has been branched off of. For this reason, when you execute `git push` of a new branch to the Intuit Github origin, the validator will validate all the current files in the current `HEAD` of the branch. For instance:
+Because branches are pointers in Git, there is no way to understand where the new branch has been branched off of. For this reason, when you execute `git push` of a new branch to the origin, the validator will validate all the current files in the current `HEAD` of the branch. For instance:
 
 ```
 ~/dev/github/intuit/servicesplatform-tools/spring-cloud-config-publisher-config on  feature/new-validation ⌚ 13:12:14
@@ -158,7 +158,7 @@ Total 9 (delta 6), reused 0 (delta 0)
 remote: Resolving deltas: 100% (6/6), completed with 4 local objects.
 remote: validate_config_files.py: failed with exit status 1
 remote: ##################################################
-remote: ###### Spring Cloud Config Validator 1.0.0 #######
+remote: ###### Intuit Spring Cloud Config Validator 1.0.0 #######
 remote: ##################################################
 remote: Validating new branch...
 remote: Processing commit=e80c30606223ee39aeddf3f01086523f0288ed6d ref=refs/heads/feature/new-validation
