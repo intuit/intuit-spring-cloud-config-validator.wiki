@@ -12,10 +12,8 @@
 <a name="purpose"></a>
 ## What's the purpose of the Config Validator?
 
-> **Requirement**
-> Make sure you understand the [purpose of the config server](https://github.intuit.com/servicesplatform-tools/spring-cloud-config-reference-service/wiki) and how it helps you manage service configuration stored in Github repos.
 
-The Spring Cloud Config Validator, aka `Config Validator`, can be used to **automagically** validate changes in configuration files from a Spring Cloud Config repo. That is, when changing files with extensions `.json`, `.yml` or `.yaml`, or `.properties`, Intuit's Github Enterprise can statically validate those files on your behalf and, as a result of a failure, block commits from being merged on the `Intuit.com` origin.
+The Spring Cloud Config Validator, aka `Config Validator`, can be used to **automagically** validate changes in configuration files from a Spring Cloud Config repo. That is, when changing files with extensions `.json`, `.yml` or `.yaml`, or `.properties`, Github Enterprise can statically validate those files on your behalf and, as a result of a failure, block commits from being merged on the origin.
 
 This project is an optional helper service that can help you and your team increase the quality of the changes made to configuration files. In fact, it will definitely help you during any phase from development to production.
 
@@ -52,7 +50,7 @@ Please contact the team on the links below for requirements.
 <a name="setup"></a>
 ## What are the steps to setup my config repo?
 
-Make sure you already have [setup a config repo with properties](https://github.intuit.com/servicesplatform-tools/spring-cloud-config-reference-service/wiki/Config-Properties-Setup). Then, you can go to the section [Setup Config Repo Hook](Setup-Config-Repo-Pre-receive-Hook) for details.
+Make sure you already have config properties. 
 
 <a name="run-local"></a>
 ## Can I run the scripts locally?
