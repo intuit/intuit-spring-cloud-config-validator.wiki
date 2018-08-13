@@ -14,8 +14,8 @@ The `Spring Cloud Config Validator` project exposes its script as a Pre-receive 
 
 Scenario                 | Expected Behavior
 ------------------------ | ---
-Validate Local`git push` | When the user executes `git push origin REPO` and the origin is a valid Intuit's Github Enterprise URL.
-Validate Online commits  | When updating any Config Server configuration file through the Intuit's Github Enterprise UI.
+Validate Local`git push` | When the user executes `git push origin REPO` and the origin is a valid Github Enterprise URL.
+Validate Online commits  | When updating any Config Server configuration file through the Github Enterprise UI.
 Validate Pull Requests   | When pressing the button `Merge Pull Request` when accepting a Pull Request.
 
 Enabling or disabling the hook is enabled.
