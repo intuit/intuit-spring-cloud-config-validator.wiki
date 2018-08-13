@@ -10,7 +10,7 @@
 > **Information**
 > - Pre-receive hooks are fully documented at https://help.github.com/enterprise/2.8/admin/guides/developer-workflow/about-pre-receive-hooks/
 
-The `Spring Cloud Config Validator` project exposes its script as a Pre-receive hook in Github Enterprise, which is fully compatible with the Intuit's Github Host. The Validator script will validate configuration changes in the following scenarios:
+The `Spring Cloud Config Validator` project exposes its script as a Pre-receive hook in Github Enterprise, which is fully compatible with the Github Host. The Validator script will validate configuration changes in the following scenarios:
 
 Scenario                 | Expected Behavior
 ------------------------ | ---
