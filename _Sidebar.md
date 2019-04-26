@@ -4,6 +4,7 @@
 
 ### Setup
 * [Setup Config Repo Hook](https://github.com/intuit/spring-cloud-config-validator/wiki/Setup-Config-Repo-Pre-receive-Hook)
+* [DevTool](https://github.com/intuit/spring-cloud-config-validator/wiki/Setup-Config-Repo-Pre-receive-Hook)
 
 ### Validations
 * [Validate Local Commits](https://github.com/intuit/spring-cloud-config-validator/wiki/Validate-Local-Commits)
